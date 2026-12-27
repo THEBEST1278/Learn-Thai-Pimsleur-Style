@@ -85,6 +85,8 @@ app/course.js     units and phrases  <- add material here
 app/dialogues.js  the Talk conversations
 app/drills.js     new sentences for Listen
 app/texts.js      short texts to read, with questions (Letters › Read)
+app/write.js       the letters to write by hand (Letters › Write); licences in docs/licenses
+app/trace.js       the pad they are written on, and how it checks them (tools/check_write.js)
 app/letters.js    consonants, vowels, tone marks
 app/tones.js      tone from spelling: the rules, the chart, tone and sound pairs
 app/etymology.js  where words come from, and the word families
