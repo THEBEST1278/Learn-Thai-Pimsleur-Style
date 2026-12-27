@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 1809 recorded so far.
+For a woman: these are the forms a woman says. 0 of 1840 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -2109,3 +2109,39 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `0d256b54d9` | ข้าว | khâao | example for ก้: rice |  |
 | `5f40d61a49` | ไม้ตรี | mái trii | name of ก๊ (tone mark) |  |
 | `7499c7e1a3` | ไม้จัตวา | mái jàt-ta-waa | name of ก๋ (tone mark) |  |
+
+## Short texts
+
+| File name | Thai | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `22aadbcdfd` | เปิด | pòet | Signs in town: Open |  |
+| `0e7fbf0a9c` | วันนี้ปิด | wan-níi pìt | Signs in town: Closed today |  |
+| `2c686b22d3` | ทางออก | thaang ɔ̀ɔk | Signs in town: Exit |  |
+| `94bc25ba2a` | สวัสดีค่ะ ฉันชื่อพลอย | sa-wàt-dii khâ, chǎn chûue phloi | Ploy introduces herself: Hello! My name is Ploy. |  |
+| `70cbaf103f` | ฉันอยู่กรุงเทพ | chǎn yùu krung-thêep | Ploy introduces herself: I live in Bangkok. |  |
+| `a948b2d5d3` | ฉันอายุสามสิบ เป็นครูค่ะ | chǎn aa-yú sǎam-sìp, pen khruu khâ | Ploy introduces herself: I'm thirty, and I'm a teacher. |  |
+| `be773c112b` | แต่งงานแล้ว มีลูกสองคน | tɛ̀ng-ngaan lɛ́ɛo, mii lûuk sɔ̌ɔng khon | Ploy introduces herself: I'm married and I have two children. |  |
+| `cfe60e5cc3` | ฉันชอบดนตรีค่ะ | chǎn chɔ̂ɔp don-trii khâ | Ploy introduces herself: I like music. |  |
+| `95acfa01c5` | ไปตลาดหน่อยนะ | pai tà-làat nɔ̀i ná | A shopping list: Please go to the market. |  |
+| `1843ae31ee` | เราต้องซื้อขนมปัง นม และไข่ | rao tɔ̂ng súue kha-nǒm-pang, nom, lɛ́ khài | A shopping list: We need bread, milk and eggs. |  |
+| `24fd1cc4fb` | แล้วก็มะเขือเทศหนึ่งกิโล | lɛ́ɛo kɔ̂ɔ ma-khǔea-thêet nùeng kì-loo | A shopping list: And a kilo of tomatoes. |  |
+| `f75b6e12c4` | อย่าซื้อปลานะ แพงไป | yàa súue plaa ná, phɛɛng pai | A shopping list: Don't buy fish: it's too expensive. |  |
+| `4c50100a2b` | ขอบคุณค่ะ เจอกันตอนเย็น | khɔ̀ɔp-khun khâ, joe kan tɔɔn yen | A shopping list: Thank you! See you this evening. |  |
+| `5ceed303b0` | สวัสดีค่ะ ตอนนี้ฉันอยู่เชียงใหม่ | sa-wàt-dii khâ, tɔɔn-níi chǎn yùu chiang-mài | A message from Chiang Mai: Hi! I'm in Chiang Mai now. |  |
+| `1f4007244a` | มาที่นี่ครั้งแรก สวยมาก | maa thîi-nîi khráng rɛ̂ɛk, sǔai mâak | A message from Chiang Mai: This is my first time here, and it's very beautiful. |  |
+| `903fe94e73` | เมื่อวานไปพิพิธภัณฑ์ | mûea-waan pai phí-phít-thá-phan | A message from Chiang Mai: Yesterday I went to the museum. |  |
+| `0787d27880` | อาหารอร่อยมาก แล้วก็ถูก | aa-hǎan a-rɔ̀i mâak, lɛ́ɛo kɔ̂ɔ thùuk | A message from Chiang Mai: The food is very good, and it's cheap. |  |
+| `2d97449e4d` | พรุ่งนี้ฝนจะตก ก็เลยอยู่โรงแรม | phrûng-níi fǒn jà tòk, kɔ̂ɔ loei yùu roong-rɛɛm | A message from Chiang Mai: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `5caf4b6a37` | คิดถึงนะ | khít-thǔeng ná | A message from Chiang Mai: I miss you! |  |
+| `d45b348cf9` | สวัสดีจ้ะลูก วันนี้เป็นยังไงบ้าง | sa-wàt-dii jâ lûuk, wan-níi pen yang-ngai bâang | A message from Grandma: Hello, my dear! How are you today? |  |
+| `dcc1ff067a` | แม่บอกว่าเป็นไข้ | mɛ̂ɛ bɔ̀ɔk wâa pen khâi | A message from Grandma: Your mum says you have a fever. |  |
+| `0ce8033224` | ดื่มชาแล้วก็นอนเยอะๆ | dùuem chaa lɛ́ɛo kɔ̂ɔ nɔɔn yóe-yóe | A message from Grandma: Drink tea and sleep a lot. |  |
+| `67d8bdcdcd` | พรุ่งนี้อย่าไปทำงานนะ | phrûng-níi yàa pai tham-ngaan ná | A message from Grandma: Don't go to work tomorrow. |  |
+| `64011a2630` | ยายอธิษฐานให้นะ | yaai a-thít-thǎan hâi ná | A message from Grandma: I'm praying for you. |  |
+| `fdf628803b` | หายไวๆ นะ ขอพระเจ้าอวยพร | hǎai wai-wai ná, khɔ̌ɔ phrá-jâo uai-phɔɔn | A message from Grandma: Get well soon. God bless you! |  |
+| `9808ca2a67` | วันหนึ่ง มาลีไปตลาด | wan nùeng, maa-lii pai tà-làat | The lost wallet: One day Malee went to the market. |  |
+| `80130aee10` | อยู่ๆ เขาพูดว่า "กระเป๋าสตางค์อยู่ที่ไหน" | yùu-yùu khǎo phûut wâa "kra-pǎo sà-taang yùu thîi-nǎi" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `e962447644` | เขากังวลมาก | khǎo kang-won mâak | The lost wallet: She was very worried. |  |
+| `e5b69f3e85` | ผู้ชายคนหนึ่งพูดว่า "นี่กระเป๋าของคุณไหมครับ" | phûu-chaai khon nùeng phûut wâa "nîi kra-pǎo khɔ̌ɔng khun mǎi khráp" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `6763d4f8b9` | "ใช่ค่ะ ขอบคุณค่ะ" มาลีพูด | "châi khâ, khɔ̀ɔp-khun khâ" maa-lii phûut | The lost wallet: “Yes! Thank you!” said Malee. |  |
+| `4e12115dfc` | สุดท้ายเขาก็ดีใจ "ขอบคุณพระเจ้า" | sùt-tháai khǎo kɔ̂ɔ dii-jai "khɔ̀ɔp-khun phrá-jâo" | The lost wallet: In the end she was happy. “Thank God!” |  |

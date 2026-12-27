@@ -84,6 +84,7 @@ app/lang.js       everything the engine needs to know about Thai
 app/course.js     units and phrases  <- add material here
 app/dialogues.js  the Talk conversations
 app/drills.js     new sentences for Listen
+app/texts.js      short texts to read, with questions (Letters › Read)
 app/letters.js    consonants, vowels, tone marks
 app/tones.js      tone from spelling: the rules, the chart, tone and sound pairs
 app/etymology.js  where words come from, and the word families

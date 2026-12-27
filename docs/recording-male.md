@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 1809 recorded so far.
+For a man: these are the forms a man says. 0 of 1823 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -2109,3 +2109,22 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `0d256b54d9` | ข้าว | khâao | example for ก้: rice |  |
 | `5f40d61a49` | ไม้ตรี | mái trii | name of ก๊ (tone mark) |  |
 | `7499c7e1a3` | ไม้จัตวา | mái jàt-ta-waa | name of ก๋ (tone mark) |  |
+
+## Short texts
+
+| File name | Thai | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `22aadbcdfd` | เปิด | pòet | Signs in town: Open |  |
+| `0e7fbf0a9c` | วันนี้ปิด | wan-níi pìt | Signs in town: Closed today |  |
+| `2c686b22d3` | ทางออก | thaang ɔ̀ɔk | Signs in town: Exit |  |
+| `439fc8edf1` | สวัสดีครับ ขอโทษที่มาสาย | sa-wàt-dii khráp, khɔ̌ɔ-thôot thîi maa sǎai | A friend who's late: Hi! Sorry, I'm late. |  |
+| `4c13e34529` | ฝนตกหนักมาก | fǒn tòk nàk mâak | A friend who's late: It's raining a lot. |  |
+| `7199ec9572` | ผมอยู่บนรถเมล์ | phǒm yùu bon rót-mee | A friend who's late: I'm on the bus. |  |
+| `8845d38a2a` | อีกสิบนาทีถึงร้านกาแฟครับ | ìik sìp naa-thii thǔeng ráan kaa-fɛɛ khráp | A friend who's late: I'll be at the café in ten minutes. |  |
+| `86cfec1932` | หิวข้าวมาก! เจอกันครับ | hǐu khâao mâak! joe kan khráp | A friend who's late: I'm very hungry! See you soon! |  |
+| `9808ca2a67` | วันหนึ่ง มาลีไปตลาด | wan nùeng, maa-lii pai tà-làat | The lost wallet: One day Malee went to the market. |  |
+| `80130aee10` | อยู่ๆ เขาพูดว่า "กระเป๋าสตางค์อยู่ที่ไหน" | yùu-yùu khǎo phûut wâa "kra-pǎo sà-taang yùu thîi-nǎi" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `e962447644` | เขากังวลมาก | khǎo kang-won mâak | The lost wallet: She was very worried. |  |
+| `e5b69f3e85` | ผู้ชายคนหนึ่งพูดว่า "นี่กระเป๋าของคุณไหมครับ" | phûu-chaai khon nùeng phûut wâa "nîi kra-pǎo khɔ̌ɔng khun mǎi khráp" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `6763d4f8b9` | "ใช่ค่ะ ขอบคุณค่ะ" มาลีพูด | "châi khâ, khɔ̀ɔp-khun khâ" maa-lii phûut | The lost wallet: “Yes! Thank you!” said Malee. |  |
+| `4e12115dfc` | สุดท้ายเขาก็ดีใจ "ขอบคุณพระเจ้า" | sùt-tháai khǎo kɔ̂ɔ dii-jai "khɔ̀ɔp-khun phrá-jâo" | The lost wallet: In the end she was happy. “Thank God!” |  |

@@ -919,3 +919,21 @@ window.LEXICON = {
   "เครื่องซัก": {"en":"washing machine (the first part of เครื่องซักผ้า)","match":["washing machine"]},
   "เฟอร์นิเจอร์ไหม": {"en":"furniture + the question word ไหม","match":["furniture"]},
 };
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "พลอย": { en: "Ploy (a name)", match: ["ploy"] },
+  "สามสิบ": { en: "thirty", match: ["thirty"] },
+  "ดนตรี": { en: "music", match: ["music"] },
+  "บน": { en: "on", match: ["on"] },
+  "รถเมล์": { en: "a bus", match: ["bus"] },
+  "มะเขือเทศ": { en: "a tomato, tomatoes", match: ["tomatoes"] },
+  "กิโล": { en: "a kilo", match: ["a kilo"] },
+  "อย่า": { en: "don't", match: ["don't"] },
+  "พิพิธภัณฑ์": { en: "a museum", match: ["museum"] },
+  "จ้ะ": { en: "(a warm, polite ending, to family and children)", match: [] },
+  "ไวๆ": { en: "soon, quickly", match: ["soon"] },
+  "มาลี": { en: "Malee (a name)", match: ["malee"] },
+  "สตางค์": { en: "money, a coin (กระเป๋าสตางค์: wallet)", match: [] },
+  "กังวล": { en: "worried", match: ["worried"] },
+});
